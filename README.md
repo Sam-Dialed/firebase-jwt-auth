@@ -8,15 +8,18 @@ A RESTful authentication microservice built with Node.js, Express, Firebase Auth
 
 ## Screenshots
 
-### Login Page
-![Login Page](screenshots/login.png)
+### UI
+| Login | Signup |
+|---|---|
+| ![Login](screenshots/ui-login.png) | ![Signup](screenshots/ui-signup.png) |
 
-### Signup Page
-![Signup Page](screenshots/signup.png)
+### API Responses
+| Signup Response | Login Response |
+|---|---|
+| ![Signup Response](screenshots/api-signup-response.png) | ![Login Response](screenshots/api-login-response.png) |
 
-### Successful Auth Response
-![Auth Response](screenshots/auth-response.png)
-
+### Firebase — Users Created
+![Firebase Users](screenshots/firebase-users.png)
 ---
 
 ## Architecture
